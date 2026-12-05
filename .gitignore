@@ -1,0 +1,5 @@
+.pio/
+__pycache__/
+artifacts/*.ppm
+artifacts/*-host
+.venv/

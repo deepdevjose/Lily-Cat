@@ -1,0 +1,36 @@
+Processing lilygo_pet_rp2350 (platform: https://github.com/maxgerhardt/platform-raspberrypi.git#5d4561a05e3b212660ac6fdd3fbfb328d1988aa1; board: generic_rp2350; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/raspberrypi/generic_rp2350.html
+PLATFORM: Raspberry Pi RP2040 (1.20.0+sha.5d4561a) > RP2350
+HARDWARE: RP2350 150MHz, 512KB RAM, 16MB Flash
+DEBUG: Current (blackmagic) External (blackmagic, cmsis-dap, jlink, picoprobe, raspberrypi-swd)
+PACKAGES: 
+ - framework-arduinopico @ 1.60100.0 (6.1.0) 
+ - tool-picotool-rp2040-earlephilhower @ 5.160100.260719 (16.1.0) 
+ - tool-pioasm-rp2040-earlephilhower @ 5.160100.260719 (16.1.0) 
+ - toolchain-rp2040-earlephilhower @ 5.160100.260719 (16.1.0)
+Flash size: 16.00MB
+Sketch size: 15.00MB
+Filesystem size: 1.00MB
+PSRAM size: 0.00MB
+Maximium Sketch size: 15724544 EEPROM start: 0x10fff000 Filesystem start: 0x10eff000 Filesystem end: 0x10fff000
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain+, Compatibility ~ soft
+Found 80 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- SensorLib @ 0.1.6
+|-- SPI @ 1.0
+|-- Wire @ 1.0
+|-- TFT_eSPI @ 2.5.33
+|-- LittleFS @ 0.1.0
+Building in release mode
+Retrieving maximum program size .pio/build/lilygo_pet_rp2350/firmware.elf
+Checking size .pio/build/lilygo_pet_rp2350/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  13.0% (used 67944 bytes from 524288 bytes)
+Flash: [          ]   0.6% (used 100516 bytes from 15724544 bytes)
+Building .pio/build/lilygo_pet_rp2350/firmware.bin
+Building .pio/build/lilygo_pet_rp2350/firmware.bin.signed
+========================= [SUCCESS] Took 2.30 seconds =========================

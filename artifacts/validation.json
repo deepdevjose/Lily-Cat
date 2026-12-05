@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-02",
+  "version": "1.1",
+  "board": "LILYGO T-Pico2 RP2350",
+  "usb_serial": "92B7A6170EC89478",
+  "ram_static_bytes": 67944,
+  "flash_program_bytes": 100516,
+  "animation_states": 14,
+  "host_tests": "PASS: drag capture, 2D movement, long holds, bounds, inertia, cancel, offset, combo, timer rollover, CRC, personality, all states/screens, dirty reconstruction",
+  "build": "PASS",
+  "upload": "PASS",
+  "flash_verification": "100% OK",
+  "runtime": [
+    "PET v1.1 state=CONTENT touch=0 ready=1 drag=0 score=0 frame_us=7179 missed=0 storage=1",
+    "PET v1.1 state=CONTENT touch=0 ready=1 drag=0 score=0 frame_us=7822 missed=0 storage=1"
+  ],
+  "touch_driver_initialization": "PASS ready=1",
+  "storage": "UNFORMATTED; explicit Settings provisioning required",
+  "physical_drag_and_touch_alignment": "USER ACCEPTANCE PENDING",
+  "visual_qa": "Production C++ play preview and 14-state contact sheet inspected; physical LCD not observed",
+  "firmware.bin_sha256": "363fc3bac4d0620cb3cc29d6fc2ba3013ab4f34fb5c3ea3e49e42af7c04695dd",
+  "firmware.elf_sha256": "f639880cf2f4cf7493998fe518230d6eedb791f4ac782116f2cfb0202d902f60",
+  "uf2_sha256": "64c0efbb00f95b2fc1b41072bec3190e8fa4addc9a0dd4ddac8ea8df1ef1a365"
+}
